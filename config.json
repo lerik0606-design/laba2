@@ -1,0 +1,13 @@
+{
+  "window_width": 800,
+  "window_height": 600,
+  "animation_speed": 60,
+  "background_color": [25, 25, 40],
+  "triangle_color": [255, 100, 150],
+  "circle_color": [100, 200, 255],
+  "transition_duration": 3.0,
+  "triangle_radius": 200,
+  "circle_radius": 150,
+  "num_points": 500,
+  "triangle_sharpness": 0.3
+}
